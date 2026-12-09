@@ -1,0 +1,20 @@
+id: Viterbi_Project_vitDec
+label: vitDec
+category: '[Viterbi_Project]'
+
+templates:
+  imports: from gnuradio import Viterbi_Project
+  make: Viterbi_Project.vitDec()
+
+
+inputs:
+- label: in
+  domain: stream
+  dtype: complex
+
+
+outputs:
+- label: out
+  dtype: byte
+
+file_format: 1

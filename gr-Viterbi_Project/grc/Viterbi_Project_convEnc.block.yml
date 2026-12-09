@@ -1,0 +1,16 @@
+id: Viterbi_Project_convEnc
+label: convEnc
+category: '[Viterbi_Project]'
+
+templates:
+  imports: from gnuradio import Viterbi_Project
+  make: Viterbi_Project.convEnc()
+
+inputs:
+- label: in
+  dtype: byte
+outputs:
+- label: out
+  domain: stream
+  dtype: complex
+file_format: 1
