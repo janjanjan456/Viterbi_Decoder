@@ -14,6 +14,8 @@ private:
     bool active; //realizes infinite path_metric in the beginning of the algorithm
 public:
 
+    Trellis_Path(): active(false){}
+
     Trellis_Path(bool a): active(a){}
    
     bool is_active() const

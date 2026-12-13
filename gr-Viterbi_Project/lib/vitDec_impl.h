@@ -10,7 +10,6 @@
 
 #include <gnuradio/Viterbi_Project/vitDec.h>
 
-//added by Jan
 #include"Viterbi_Algorithm/Viterbi_Algorithm.h"
 
 
@@ -22,7 +21,7 @@ class vitDec_impl : public vitDec
 {
 private:
     
-    Viterbi_Algorithm vitAlg;
+    Viterbi_Algorithm vit_alg;
 
 public:
     vitDec_impl();

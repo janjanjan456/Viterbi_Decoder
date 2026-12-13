@@ -45,9 +45,9 @@ int vitDec_impl::work(int noutput_items,
 
     for(int i = 0; i < noutput_items*8; i++ ){
         if((i % 8) == 0){
-            out[i/8] = vitAlg.make_byte();
+            out[i/8] = vit_alg.make_byte();
         }
-        vitAlg.work(in[i]);
+        vit_alg.work(in[i]);
     }
 
     // Tell runtime system how many output items we produced.

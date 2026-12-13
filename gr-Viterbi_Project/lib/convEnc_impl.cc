@@ -30,7 +30,6 @@ using input_type = uint8_t;
 using output_type = gr_complex;
 convEnc::sptr convEnc::make() { return gnuradio::make_block_sptr<convEnc_impl>(); }
 
-
 /*
  * The private constructor
  */
